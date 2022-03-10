@@ -15,7 +15,22 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many reviews`
-+ `has_many products`
++ `has_one cart`
++ `has_many products through cart`
+
+## `cart`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `user_id`         | integer   | not null, indexed         |
+| `product_id`      | integer   | not null, indexed         |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ `user_id` references `users`  
++ `product_id` references `products`  
++ `belongs_to user`
++ `belongs_to product`
 
 ## `products`
 | column name          | data type | details                        |
@@ -25,10 +40,20 @@
 | `category`           | string    | not null                       |
 | `price`              | float     | not null                       |
 | `description`        | string    | not null                       |
-| `user_id`            | integer   | not null, foreign key          |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `user_id` references `users`  
-+ index on `user_id`
-+ `belongs_to user`
++ `has_many carts`
+
+## `reviews`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `body`               | string    | not null                       |
+| `author_id`          | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `author_id` references `users`
++ index on `author_id`
++ `belongs_to author`
