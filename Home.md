@@ -6,7 +6,6 @@ Welcome to the fetchwell wiki!
 
 + [MVP list](mvp-list)
 + [Schema](schema)
-+ [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
++ [Frontend Routes](Frontend Routes)
 + [Wireframes](wireframes)
