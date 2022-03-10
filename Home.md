@@ -8,4 +8,4 @@ Welcome to the fetchwell wiki!
 + [Schema](schema)
 + [Sample State](sample-state)
 + [Frontend Routes](frontend-routes)
-+ [Wireframes](wireframes)
++ [Backend Routes](backend-routes)
