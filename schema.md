@@ -44,16 +44,23 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `has_many carts`
++ `has_many reviews`
 
 ## `reviews`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `body`               | string    | not null                       |
+| `rating`             | integer   | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
+| `product_id`         | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `author_id` references `users`
++ `product_id` references `products`
 + index on `author_id`
++ index on `product_id`
 + `belongs_to author`
++ `belongs_to product`
+
