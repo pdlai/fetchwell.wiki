@@ -1,0 +1,50 @@
+```js
+{
+  entities: {
+    users: {
+      11: {
+        id: 11,
+        username: "bob",       
+      },
+      25: {
+        id: 25,
+        username: "joe",
+      },
+      96: {
+        id: 96,
+        username: "frank",
+      }
+    },
+    cart: {
+      id: 42,
+      user_id: 96,
+      items: [product_ids]
+    },
+    products: {
+        1: {
+           id: 1, 
+           name: blue jeans,
+           category: men pants,
+           price: 3.50,
+           description: fit just right,
+        },
+        2: {
+           id: 2, 
+           name: green sweater,
+           category: women sweaters,
+           price: 3.99,
+           description: best to wear all the time,
+        }
+    }
+  },
+  ui: {
+    loading: true/false,
+    modal: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    reviewForm: ["Review body cannot be blank/must have a rating]
+  },
+  session: { currentUserId: 25 }
+}
+```
