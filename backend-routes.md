@@ -21,6 +21,7 @@
 ### `products`
 + `GET /api/products` - returns relevant products (filtered by `data`/`params`)
 + `GET /api/products/:id` - returns product
++ `POST /api/products/:id` - adds product to the cart
 
 ### `reviews`
 + `POST /api/products/:id/new` - creates a review
