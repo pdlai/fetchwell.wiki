@@ -8,7 +8,7 @@
       }
     },
     cart: {
-      id: 52
+      id: 52,
       user_id: 96,
       items: [product_ids]
     },
