@@ -10,7 +10,15 @@
     cart: {
       id: 52,
       user_id: 96,
-      items: [product_ids]
+      items: {
+        1: {
+           id: 2, 
+           name: green sweater,
+           category: women sweaters,
+           price: 3.99,
+           description: best to wear all the time,
+        }
+      }
     },
     products: {
         1: {
