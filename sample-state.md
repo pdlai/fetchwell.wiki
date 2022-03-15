@@ -16,7 +16,6 @@
       }
     },
     cart: {
-      id: 42,
       user_id: 96,
       items: [product_ids]
     },
