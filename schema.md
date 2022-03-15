@@ -15,10 +15,10 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many reviews`
-+ `has_one cart`
-+ `has_many products through cart`
++ `has_many cart_items`
++ `has_many products through cart_items`
 
-## `cart`
+## `cart_items`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -43,7 +43,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `has_many carts`
++ `has_many carts_items`
 + `has_many reviews`
 
 ## `reviews`
