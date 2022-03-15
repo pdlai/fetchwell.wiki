@@ -2,20 +2,13 @@
 {
   entities: {
     users: {
-      11: {
-        id: 11,
-        username: "bob",       
-      },
-      25: {
-        id: 25,
-        username: "joe",
-      },
       96: {
         id: 96,
         username: "frank",
       }
     },
     cart: {
+      id: 52
       user_id: 96,
       items: [product_ids]
     },
