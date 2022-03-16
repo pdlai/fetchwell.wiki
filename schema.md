@@ -51,13 +51,13 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `location`           | string    | not null                       |
-| `size_purchased`     | string    | not null                       |
-| `usual_size`         | string    | not null                       |
-| `height`             | string    | not null                       |
-| `weight`             | string    | not null                       |
-| `body_type`          | string    | not null                       |
-| `bust_size`          | string    | not null                       |
-| `overall_fit`        | integer   | not null                       |
+| `size_purchased`     | string    |                                |
+| `usual_size`         | string    |                                |
+| `height`             | string    |                                |
+| `weight`             | string    |                                |
+| `body_type`          | string    |                                |
+| `bust_size`          | string    |                                |
+| `overall_fit`        | integer   |                                |
 | `rating`             | integer   | not null                       |
 | `summary`            | string    | not null                       |
 | `description`        | string    | not null                       |
