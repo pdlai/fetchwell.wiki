@@ -50,8 +50,17 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
+| `location`           | string    | not null                       |
+| `size_purchased`     | string    | not null                       |
+| `usual_size`         | string    | not null                       |
+| `height`             | string    | not null                       |
+| `weight`             | string    | not null                       |
+| `body_type`          | string    | not null                       |
+| `bust_size`          | string    | not null                       |
+| `overall_fit`        | integer   | not null                       |
 | `rating`             | integer   | not null                       |
+| `summary`            | string    | not null                       |
+| `description`        | string    | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `product_id`         | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
@@ -63,4 +72,21 @@
 + index on `product_id`
 + `belongs_to author`
 + `belongs_to product`
+
+## `likes`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `review_id`       | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `user_id` references `users`  
++ `review_id` references `reviews`
++ index on `[:review_id, :user_id], unique: true`
++ `belongs_to review`
++ `belongs_to user`
+
+// We don't need a separate index for `review_id` or `user_id` because the first index adds it for us.
 
