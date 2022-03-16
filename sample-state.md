@@ -1,23 +1,17 @@
 ```js
 {
   entities: {
-    users: {
+    user: {
       96: {
         id: 96,
         username: "frank",
       }
     },
-    cart: {
-      id: 52,
-      user_id: 96,
-      items: {
-        1: {
-           id: 2, 
-           name: green sweater,
-           category: women sweaters,
-           price: 3.99,
-           description: best to wear all the time,
-        }
+    cartItems: {
+      1: {
+         productId: 2, 
+         userId: 2,
+         quantity: 4
       }
     },
     products: {
@@ -27,6 +21,7 @@
            category: men pants,
            price: 3.50,
            description: fit just right,
+           image
         },
         2: {
            id: 2, 
@@ -42,21 +37,21 @@
         body: "bad sweater",
         rating: 2,
         authorId: 3,
-        product_id: 2,
+        productId: 2,
       },
       2: {
         id: 2,
         body: "good sweater",
         rating: 5,
         authorId: 3,
-        product_id: 2,
+        productId: 2,
       },
       3: {
         id: 3,
         body: "ok jeans",
         rating: 3,
         authorId: 1,
-        product_id: 1,
+        productId: 1,
       }
     }
   },
