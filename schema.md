@@ -23,6 +23,7 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `quantity`        | integer   | not null                  |
+| `size`            | string    | not null                  |
 | `user_id`         | integer   | not null, indexed         |
 | `product_id`      | integer   | not null, indexed         |
 | `created_at`      | datetime  | not null                  |
@@ -38,6 +39,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null                       |
+| `gender`             | string    | not null                       |
 | `category`           | string    | not null                       |
 | `price`              | float     | not null                       |
 | `description`        | string    | not null                       |
