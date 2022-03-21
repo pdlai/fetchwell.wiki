@@ -41,6 +41,7 @@
 | `name`               | string    | not null                       |
 | `gender`             | string    | not null                       |
 | `category`           | string    | not null                       |
+| `subcategory`        | string    | not null                       |
 | `price`              | float     | not null                       |
 | `description`        | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
