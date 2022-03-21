@@ -55,6 +55,13 @@
       }
     }
   },
+  likes: {
+    1: {
+      id: 5,
+      userId: 2,
+      reviewId: 3
+    }
+  },
   ui: {
     loading: true/false,
     modal: true/false
