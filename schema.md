@@ -64,7 +64,7 @@
 | `overall_fit`        | integer   |                                |
 | `rating`             | integer   | not null                       |
 | `summary`            | string    | not null                       |
-| `description`        | string    | not null                       |
+| `description`        | text      | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `product_id`         | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
