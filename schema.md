@@ -64,7 +64,7 @@
 | `weight`             | string    |                                |
 | `body_type`          | string    |                                |
 | `bust_size`          | string    |                                |
-| `overall_fit`        | integer   |                                |
+| `overall_fit`        | integer   | not null                       |
 | `rating`             | integer   | not null                       |
 | `summary`            | string    | not null                       |
 | `description`        | text      | not null                       |
