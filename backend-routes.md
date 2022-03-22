@@ -26,3 +26,9 @@
 ### `reviews`
 + `POST /api/reviews` - creates a review
 
+### `likes`
++ `POST /api/likes` - creates a like
++ `DELETE /api/likes` - deletes a like
+
+
+
