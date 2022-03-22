@@ -53,14 +53,14 @@
         authorId: 1,
         productId: 1,
       }
-    }
-  },
-  likes: {
-    1: {
-      id: 5,
-      userId: 2,
-      reviewId: 3
-    }
+    },
+    likes: {
+      1: {
+        id: 5,
+        userId: 2,
+        reviewId: 3
+      }
+    },
   },
   ui: {
     loading: true/false,
