@@ -16,7 +16,9 @@
 + index on `session_token, unique: true`
 + `has_many reviews`
 + `has_many cart_items`
++ `has_many likes`
 + `has_many products through cart_items`
+
 
 ## `cart_items`
 | column name       | data type | details                   |
