@@ -17,6 +17,7 @@
 + `GET /api/cart_items` - returns relevant products in cart
 + `DELETE /api/cart_items/:id` - remove a cart item
 + `POST /api/cart_items/` - adds product to the cart
++ `PATCH /api/cart_items/:id` - increase or decrease the quantity of the product
 
 ### `products`
 + `GET /api/products` - returns relevant products (filtered by `data`/`params`)
